@@ -48,4 +48,6 @@ Proyecto en Equipo: API + SPA para la gestión de tickets, con autenticación me
 Construyendo APIs REST con **C#**
 Aprendiendo **C#** y **C++**
 
-## Contact
+## Contacto
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:augustobogado4444@gmail.com)
+**augustobogado4444@gmail.com**
