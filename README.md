@@ -18,6 +18,7 @@ Buscando mi primera experiencia profesional como desarrollador backend, en un eq
 
 ### AsI-Moodle · Asistente RAG para Moodle
 Proyecto en Equipo: Asistente virtual basado en RAG (Retrieval-Augmented Generation) para la plataforma Moodle de la Subsecretaria de Recursos Humanos de Formosa. Se combina la recuperación de información contenida en manuales y documentos institucionales con la consulta de datos personalizados del usuario, como los cursos en los que está matriculado, sus calificaciones y sus actividades pendientes.
+(Repositorio actualmente en privado)
 
 **Stack:** FastAPI · pgvector · Redis · React · Prometheus
 
