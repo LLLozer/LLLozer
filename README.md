@@ -46,6 +46,7 @@ Proyecto en Equipo: API + SPA para la gestión de tickets, con autenticación me
 
 ## Ahora mismo
 Construyendo APIs REST con **C#**
+
 Aprendiendo **C#** y **C++**
 
 ## Contacto
